@@ -1398,19 +1398,73 @@ main {
   text-transform: uppercase;
 }
 
-.masthead h1 {
-  max-width: 920px;
-  margin: 0;
-  font-size: 52px;
-  font-weight: 780;
-  letter-spacing: 0;
-  line-height: 0.94;
+.pythia-masthead {
+  display: flex;
+  align-items: center;
+  gap: clamp(13px, 2vw, 26px);
 }
 
-.masthead h1 span {
-  color: transparent;
-  -webkit-text-stroke: 2px var(--ink);
-  text-stroke: 2px var(--ink);
+.pythia-masthead__seal {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: clamp(73px, 9vw, 114px);
+  aspect-ratio: 1;
+  border: 1px solid var(--ink);
+  background: var(--white);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.pythia-masthead__seal img {
+  display: block;
+  width: 77%;
+  height: auto;
+}
+
+.pythia-masthead .eyebrow {
+  margin-bottom: 8px;
+}
+
+.masthead h1 {
+  margin: 0;
+  font-size: clamp(43px, 6.2vw, 82px);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 0.93;
+}
+
+.pythia-masthead__subtitle {
+  margin: 9px 0 0;
+  font-size: clamp(14px, 1.65vw, 22px);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.pythia-view-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  margin-bottom: 10px;
+  font: 800 18px/1.1 "Inter", "Aptos", "Segoe UI", sans-serif;
+  letter-spacing: 0.025em;
+}
+
+.pythia-view-brand img {
+  display: block;
+  width: 33px;
+  height: 33px;
+  border-radius: 50%;
+}
+
+.constellation-brand .pythia-view-brand img {
+  box-shadow: 0 0 12px rgba(170, 114, 255, 0.32);
+}
+
+@media (max-width: 760px) {
+  .masthead .pythia-masthead {
+    margin-top: 45px;
+  }
 }
 
 .masthead-meta {
@@ -2869,10 +2923,6 @@ td {
 }
 
 @media (max-width: 900px) {
-  .masthead h1 {
-    font-size: 58px;
-  }
-
   .workspace,
   .below-grid {
     grid-template-columns: minmax(0, 1fr);
@@ -2962,16 +3012,6 @@ td {
 
   .masthead {
     padding: 24px 0 14px;
-  }
-
-  .masthead h1 {
-    font-size: 40px;
-    line-height: 0.96;
-  }
-
-  .masthead h1 span {
-    -webkit-text-stroke-width: 1.5px;
-    text-stroke-width: 1.5px;
   }
 
   .masthead-meta {
@@ -3125,10 +3165,6 @@ td {
 }
 
 @media (max-width: 390px) {
-  .masthead h1 {
-    font-size: 35px;
-  }
-
   .masthead-meta {
     grid-template-columns: 1fr;
   }

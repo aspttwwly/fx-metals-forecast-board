@@ -534,11 +534,12 @@ function openView(view) {
 }
 
 function updateDocumentTitle() {
-  document.title = state.view === "constellation"
-    ? `${state.symbol || "市场"} / 资产预测空间`
+  const viewName = state.view === "constellation"
+    ? "资产预测空间"
     : state.view === "terrain"
-      ? `${state.symbol || "市场"} / GMMA 等高线`
-      : `${state.symbol || "市场"} / 汇率与贵金属预测观察`;
+      ? "GMMA 等高线"
+      : "汇率与贵金属预测观察";
+  document.title = ["Pythia", state.symbol, viewName].filter(Boolean).join(" · ");
 }
 
 async function setView(view, options = {}) {

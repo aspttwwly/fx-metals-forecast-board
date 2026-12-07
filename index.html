@@ -3,9 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="汇率与贵金属预测观察：独立周频与月末预测、历史收盘、下载文件。" />
-    <title>汇率与贵金属预测观察</title>
-    <link rel="stylesheet" href="/src/styles.css?v=20261113-week-wrap" />
+    <meta name="description" content="Pythia 汇率与贵金属预测观察：独立周频与月末预测、历史收盘、下载文件。" />
+    <meta name="application-name" content="Pythia" />
+    <title>Pythia · 汇率与贵金属预测观察</title>
+    <link rel="icon" href="/favicon.ico?v=pythia" sizes="16x16 32x32 48x48" type="image/x-icon" />
+    <link rel="icon" href="/brand/pythia-favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/brand/pythia-touch-icon.png" sizes="180x180" />
+    <link rel="stylesheet" href="/src/styles.css?v=20261207-pythia" />
   </head>
   <body>
     <nav class="view-switcher" aria-label="界面模式">
@@ -23,8 +27,16 @@
 
     <main>
       <section class="masthead observatory-only" aria-labelledby="page-title">
-        <p class="eyebrow">/ FORECAST OBSERVATORY</p>
-        <h1 id="page-title">汇率与贵金属<br /><span>预测观察</span></h1>
+        <div class="pythia-masthead">
+          <div class="pythia-masthead__seal">
+            <img src="/brand/pythia-ink.png" width="192" height="192" alt="" />
+          </div>
+          <div>
+            <p class="eyebrow">/ FORECAST OBSERVATORY</p>
+            <h1 id="page-title">Pythia</h1>
+            <p class="pythia-masthead__subtitle">汇率与贵金属预测观察</p>
+          </div>
+        </div>
         <div class="masthead-meta">
           <span>日行情截至 <strong data-meta="actual-cutoff">--</strong></span>
           <span>预测批次日期 <strong data-meta="updated">--</strong></span>
@@ -395,6 +407,10 @@
       <section class="constellation-view" data-constellation-view hidden aria-labelledby="constellation-title">
         <header class="constellation-head">
           <div class="constellation-brand">
+            <div class="pythia-view-brand">
+              <img src="/brand/pythia-spectrum.webp" width="112" height="112" alt="" loading="lazy" />
+              <strong>Pythia</strong>
+            </div>
             <div class="ink-title">
               <svg class="ink-filter" aria-hidden="true">
                 <filter id="ink-bleed" x="-10%" y="-18%" width="120%" height="136%">
@@ -507,6 +523,10 @@
       <section class="terrain-view" data-terrain-view hidden aria-labelledby="terrain-title">
         <header class="terrain-page-head">
           <div class="terrain-page-head__copy">
+            <div class="pythia-view-brand">
+              <img src="/brand/pythia-gold.webp" width="112" height="112" alt="" loading="lazy" />
+              <strong>Pythia</strong>
+            </div>
             <p>/ GMMA TOPOGRAPHY · HISTORY + FORECAST</p>
             <h1 id="terrain-title" aria-label="GMMA 等高线"><span>GMMA</span><em>等高线</em></h1>
             <span data-terrain-page="subtitle">--</span>
@@ -610,6 +630,6 @@
       </form>
     </dialog>
 
-    <script type="module" src="/src/main.js?v=20261113-weekly-alignment"></script>
+    <script type="module" src="/src/main.js?v=20261207-pythia"></script>
   </body>
 </html>
